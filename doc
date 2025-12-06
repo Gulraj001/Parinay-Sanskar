@@ -1,0 +1,3 @@
+package name  : Com.Berrybloomer
+
+npx react-native-rename "Berrybloomer" -b "com.berrybloomer"

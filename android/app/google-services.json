@@ -1,0 +1,38 @@
+{
+  "project_info": {
+    "project_number": "190589921069",
+    "project_id": "sathiya-5558b",
+    "storage_bucket": "sathiya-5558b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:190589921069:android:59df4c6d9f96e8775195a4",
+        "android_client_info": {
+          "package_name": "com.parinaysanskar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "190589921069-13jh0mkdoia6tjsmg0eu94mb8lk0re7h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.parinaysanskar",
+            "certificate_hash": "35114f7d46c4d58955a61408b8ae0a0583c7abaf"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDj1j5YIL4wUiVWufbJrUzFl5mv6uHxIYk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
